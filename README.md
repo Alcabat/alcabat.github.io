@@ -48,7 +48,7 @@ Le bouton « Me soutenir » est le widget Ko-fi, en bas de `index.html` et de `m
 
 ## Avatar
 
-Remplace `assets/avatar.png`. Les pages pointent vers `/assets/avatar.png`.
+Remplace `assets/avatar.png`. La page d’accueil l’appelle `assets/avatar.png`, la page matos `../assets/avatar.png`.
 
 ## Publier
 

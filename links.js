@@ -36,7 +36,7 @@ const SITE_LINKS = {
       title: "Boutique",
       links: [
       { title: "Ma boutique Redbubble", url: "https://www.redbubble.com/people/alcabat/shop", icon: "redbubble" },
-      { title: "Le matos", url: "/matos/", icon: "matos" },
+      { title: "Le matos", url: "matos/", icon: "matos" },
       ],
     },
   ],
