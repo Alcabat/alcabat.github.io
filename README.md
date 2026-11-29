@@ -2,40 +2,53 @@
 
 Page de liens d’Alcabat, servie par GitHub Pages sur [https://alcabat.github.io](https://alcabat.github.io).
 
-Le site est statique : `index.html`, `styles.css` et l’avatar dans `assets/`. Pas de build.
+Le site est statique : les pages HTML, `styles.css`, et les boutons dans `links.js`. Pas de build.
 
 ## Modifier un lien
 
-Ouvre `index.html`. Chaque bouton est un `<a class="btn">` dans la balise `<nav>`.
+Ouvre **`links.js`**. C’est le seul fichier à toucher.
 
-- `href` : l’adresse du lien
-- `.btn-title` : le texte principal
-- `.btn-hint` : la petite ligne en dessous (optionnelle, tu peux l’enlever)
+Une ligne = un bouton :
 
-Exemple :
-
-```html
-<a class="btn" href="https://www.twitch.tv/alcabat">
-  <span class="btn-icon twitch" aria-hidden="true">
-    <!-- SVG de l’icône -->
-  </span>
-  <span class="btn-copy">
-    <span class="btn-title">Mes lives</span>
-    <span class="btn-hint">Twitch</span>
-  </span>
-  <span class="btn-arrow" aria-hidden="true"></span>
-</a>
+```javascript
+{ title: "Mes lives", hint: "Twitch", url: "https://www.twitch.tv/alcabat", icon: "twitch" },
 ```
 
-Pour ajouter un bouton, copie un bloc existant, puis change l’adresse, le texte et la classe de couleur de l’icône (`twitch`, `youtube`, `tiktok`, `x`, `bluesky`, `redbubble`). Les couleurs sont dans `styles.css`.
+- `title` : le texte du bouton
+- `hint` : la petite ligne en dessous. Tu peux l’enlever.
+- `url` : l’adresse
+- `icon` : `twitch`, `youtube`, `tiktok`, `x`, `bluesky`, `redbubble`, `amazon` ou `matos`
 
-L’ordre actuel : lives, chaîne YouTube, rediffs, extraits, X, Bluesky, boutique.
+Pour en ajouter un, copie une ligne entière, avec la virgule à la fin, et colle-la dans le bon bloc.
 
-Le bouton « Me soutenir » est le widget Ko-fi, en bas de `index.html`. Le texte se change dans l’appel à `kofiWidgetOverlay.draw`.
+La page d’accueil a trois blocs :
+
+- `Vidéo` — lives, chaîne, rediffs, extraits
+- `Réseaux` — X, Bluesky
+- `Boutique` — Redbubble et le bouton vers le matos
+
+Exemple, un lien en plus dans Réseaux :
+
+```javascript
+{
+  title: "Réseaux",
+  links: [
+    { title: "X", url: "https://x.com/AlcabatCC", icon: "x" },
+    { title: "Bluesky", url: "https://bsky.app/profile/alcabat.bsky.social", icon: "bluesky" },
+    { title: "Mon nouveau lien", url: "https://exemple.com", icon: "twitch" },
+  ],
+},
+```
+
+La page [Le matos](https://alcabat.github.io/matos/) est la liste `matos`, en bas du même fichier. Même format, icône `amazon`.
+
+Garde les guillemets. Une virgule en trop sur la dernière ligne ne casse rien. S’il manque une virgule entre deux lignes, la page n’affiche plus les boutons.
+
+Le bouton « Me soutenir » est le widget Ko-fi, en bas de `index.html` et de `matos/index.html`. Le texte se change dans `kofiWidgetOverlay.draw`.
 
 ## Avatar
 
-Remplace `assets/avatar.png`. Garde le même nom de fichier, ou mets à jour le `src` de l’image et les balises `og:image` / `twitter:image` dans `index.html`.
+Remplace `assets/avatar.png`. La page d’accueil l’appelle `assets/avatar.png`, la page matos `../assets/avatar.png`.
 
 ## Publier
 

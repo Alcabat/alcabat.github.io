@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Le matos — Alcabat</title>
+  <meta name="description" content="Le matériel qu’Alcabat utilise. Liens affiliés Amazon, sans surcoût.">
+  <link rel="canonical" href="https://alcabat.github.io/matos/">
+  <meta property="og:title" content="Le matos — Alcabat">
+  <meta property="og:description" content="Le matériel qu’Alcabat utilise. Liens affiliés Amazon, sans surcoût.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://alcabat.github.io/matos/">
+  <meta property="og:image" content="https://alcabat.github.io/assets/avatar.png">
+  <meta property="og:locale" content="fr_FR">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Le matos — Alcabat">
+  <meta name="twitter:description" content="Le matériel qu’Alcabat utilise. Liens affiliés Amazon, sans surcoût.">
+  <meta name="twitter:image" content="https://alcabat.github.io/assets/avatar.png">
+  <meta name="theme-color" content="#07080f">
+  <link rel="icon" href="../assets/avatar.png" type="image/png">
+  <link rel="apple-touch-icon" href="../assets/avatar.png">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <main class="page">
+    <header class="profile">
+      <div class="avatar-ring">
+        <img
+          src="../assets/avatar.png"
+          width="108"
+          height="108"
+          alt="Alcabat"
+          fetchpriority="high"
+          decoding="async">
+      </div>
+      <h1>Alcabat</h1>
+      <p class="tagline">Streamer et créateur de contenu</p>
+    </header>
+    <a class="back" href="../">Accueil</a>
+    <h2 class="page-title">Le matos</h2>
+    <p class="kicker">Liens affiliés</p>
+    <p class="note">Si tu passes par ces liens, je touche une petite commission, sans surcoût pour toi.</p>
+    <!-- La liste du matériel est dans links.js, bloc matos. -->
+    <div data-links="matos"></div>
+  </main>
+  <script src="../links.js"></script>
+  <script src="../site.js"></script>
+  <script src="https://storage.ko-fi.com/cdn/scripts/overlay-widget.js"></script>
+  <script>
+    kofiWidgetOverlay.draw('alcabat', {
+      'type': 'floating-chat',
+      'floating-chat.donateButton.text': 'Me soutenir',
+      'floating-chat.donateButton.background-color': '#00b9fe',
+      'floating-chat.donateButton.text-color': '#fff'
+    });
+  </script>
+</body>
+</html>
