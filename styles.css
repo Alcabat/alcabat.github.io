@@ -13,6 +13,8 @@
   --x: #f5f7fb;
   --bluesky: #4ea3ff;
   --redbubble: #ff4b5c;
+  --amazon: #ff9900;
+  --matos: #d5deef;
 }
 
 *,
@@ -84,10 +86,74 @@ h1 {
   line-height: 1.4;
 }
 
+.section-title {
+  margin: 1.35rem 0 0.5rem;
+  padding-left: 0.15rem;
+  font-size: 0.95rem;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  line-height: 1.2;
+}
+
+.section:first-child .section-title {
+  margin-top: 0.15rem;
+}
+
 .links {
   display: flex;
   flex-direction: column;
   gap: 0.55rem;
+}
+
+.back {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin-bottom: 0.85rem;
+  color: var(--muted);
+  font-size: 0.95rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.back::before {
+  content: "";
+  width: 0.45rem;
+  height: 0.45rem;
+  border-left: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: rotate(45deg);
+}
+
+.back:hover {
+  color: var(--text);
+}
+
+.back:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 3px;
+  border-radius: 0.25rem;
+}
+
+.kicker {
+  margin: 0.85rem 0 0.3rem;
+  color: var(--text);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+.note {
+  margin: 0 0 1rem;
+  color: var(--muted);
+  font-size: 0.95rem;
+  line-height: 1.45;
+}
+
+.note a {
+  color: inherit;
 }
 
 .btn {
@@ -142,6 +208,8 @@ h1 {
 .x { --icon: var(--x); }
 .bluesky { --icon: var(--bluesky); }
 .redbubble { --icon: var(--redbubble); }
+.amazon { --icon: var(--amazon); }
+.matos { --icon: var(--matos); }
 
 .btn-copy {
   display: flex;
