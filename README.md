@@ -20,16 +20,18 @@ Exemple :
     <!-- SVG de l’icône -->
   </span>
   <span class="btn-copy">
-    <span class="btn-title">Twitch</span>
-    <span class="btn-hint">Live</span>
+    <span class="btn-title">Mes lives</span>
+    <span class="btn-hint">Twitch</span>
   </span>
   <span class="btn-arrow" aria-hidden="true"></span>
 </a>
 ```
 
-Pour ajouter un bouton, copie un bloc existant, puis change l’adresse, le texte et la classe de couleur de l’icône (`twitch`, `youtube`, `tiktok`, `x`, `bluesky`, `gumroad`, `kick`). Les couleurs sont dans `styles.css`.
+Pour ajouter un bouton, copie un bloc existant, puis change l’adresse, le texte et la classe de couleur de l’icône (`twitch`, `youtube`, `tiktok`, `x`, `bluesky`, `redbubble`). Les couleurs sont dans `styles.css`.
 
-L’ordre actuel : Twitch, YouTube, puis le reste. Kick est en dernier.
+L’ordre actuel : lives, chaîne YouTube, rediffs, extraits, X, Bluesky, boutique.
+
+Le bouton « Me soutenir » est le widget Ko-fi, en bas de `index.html`. Le texte se change dans l’appel à `kofiWidgetOverlay.draw`.
 
 ## Avatar
 
